@@ -1,0 +1,23 @@
+{
+  "name": "aptitudearena-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "build": "vite build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["aptitude", "quiz", "real-time", "websocket"],
+  "author": "AptitudeArena Team",
+  "license": "ISC",
+  "description": "Real-time aptitude testing platform with live leaderboards",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
